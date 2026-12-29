@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 760" fill="none" role="img" aria-label="Wireframe data center racks on a grid floor with project cards in front">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3f2ee" stop-opacity="0"/>
+      <stop offset="1" stop-color="#f3f2ee" stop-opacity=".35"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#111" stroke-opacity=".18" stroke-width="1">
+    <path d="M70 620 L910 430 L910 700 L70 760 Z"/>
+    <path d="M118 608 L862 442"/><path d="M166 596 L814 454"/><path d="M214 584 L766 466"/>
+    <path d="M262 572 L718 478"/><path d="M310 560 L670 490"/><path d="M358 548 L622 502"/>
+    <path d="M406 536 L574 514"/><path d="M454 524 L526 526"/>
+    <path d="M130 628 L250 742"/><path d="M210 610 L340 728"/><path d="M290 592 L430 714"/>
+    <path d="M370 574 L520 700"/><path d="M450 556 L610 686"/><path d="M530 538 L700 672"/>
+    <path d="M610 520 L790 658"/><path d="M690 502 L860 644"/><path d="M770 484 L900 628"/>
+  </g>
+  <g stroke="#111" fill="none">
+    <!-- back row -->
+    <g stroke-opacity=".55" transform="translate(248 168)">
+      <path d="M0 86 L46 62 L92 86 L46 110 Z"/><path d="M0 86 V250 L46 274 V110"/><path d="M92 86 V250 L46 274"/>
+      <path d="M10 108 H82 M10 128 H82 M10 148 H82 M10 168 H82 M10 188 H82 M10 208 H82 M10 228 H82"/>
+    </g>
+    <g stroke-opacity=".55" transform="translate(352 146)">
+      <path d="M0 86 L46 62 L92 86 L46 110 Z"/><path d="M0 86 V250 L46 274 V110"/><path d="M92 86 V250 L46 274"/>
+      <path d="M10 108 H82 M10 128 H82 M10 148 H82 M10 168 H82 M10 188 H82 M10 208 H82 M10 228 H82"/>
+    </g>
+    <g stroke-opacity=".55" transform="translate(456 124)">
+      <path d="M0 86 L46 62 L92 86 L46 110 Z"/><path d="M0 86 V250 L46 274 V110"/><path d="M92 86 V250 L46 274"/>
+      <path d="M10 108 H82 M10 128 H82 M10 148 H82 M10 168 H82 M10 188 H82 M10 208 H82 M10 228 H82"/>
+    </g>
+    <g stroke-opacity=".55" transform="translate(560 102)">
+      <path d="M0 86 L46 62 L92 86 L46 110 Z"/><path d="M0 86 V250 L46 274 V110"/><path d="M92 86 V250 L46 274"/>
+      <path d="M10 108 H82 M10 128 H82 M10 148 H82 M10 168 H82 M10 188 H82 M10 208 H82 M10 228 H82"/>
+    </g>
+    <g stroke-opacity=".55" transform="translate(664 80)">
+      <path d="M0 86 L46 62 L92 86 L46 110 Z"/><path d="M0 86 V250 L46 274 V110"/><path d="M92 86 V250 L46 274"/>
+      <path d="M10 108 H82 M10 128 H82 M10 148 H82 M10 168 H82 M10 188 H82 M10 208 H82 M10 228 H82"/>
+    </g>
+    <!-- front row -->
+    <g stroke-opacity=".92" transform="translate(300 250)">
+      <path d="M0 96 L52 68 L104 96 L52 124 Z"/><path d="M0 96 V292 L52 320 V124"/><path d="M104 96 V292 L52 320"/>
+      <path d="M12 122 H92 M12 144 H92 M12 166 H92 M12 188 H92 M12 210 H92 M12 232 H92 M12 254 H92 M12 276 H92"/>
+    </g>
+    <g stroke-opacity=".92" transform="translate(418 226)">
+      <path d="M0 96 L52 68 L104 96 L52 124 Z"/><path d="M0 96 V292 L52 320 V124"/><path d="M104 96 V292 L52 320"/>
+      <path d="M12 122 H92 M12 144 H92 M12 166 H92 M12 188 H92 M12 210 H92 M12 232 H92 M12 254 H92 M12 276 H92"/>
+    </g>
+    <g stroke-opacity=".92" transform="translate(536 202)">
+      <path d="M0 96 L52 68 L104 96 L52 124 Z"/><path d="M0 96 V292 L52 320 V124"/><path d="M104 96 V292 L52 320"/>
+      <path d="M12 122 H92 M12 144 H92 M12 166 H92 M12 188 H92 M12 210 H92 M12 232 H92 M12 254 H92 M12 276 H92"/>
+    </g>
+    <g stroke-opacity=".92" transform="translate(654 178)">
+      <path d="M0 96 L52 68 L104 96 L52 124 Z"/><path d="M0 96 V292 L52 320 V124"/><path d="M104 96 V292 L52 320"/>
+      <path d="M12 122 H92 M12 144 H92 M12 166 H92 M12 188 H92 M12 210 H92 M12 232 H92 M12 254 H92 M12 276 H92"/>
+    </g>
+    <!-- cable trays -->
+    <g stroke-opacity=".4">
+      <path d="M250 168 H760"/><path d="M250 180 H760"/><path d="M292 250 H800"/><path d="M292 262 H800"/>
+      <path d="M280 150 V168 M360 138 V168 M440 126 V168 M520 114 V168 M600 102 V168 M680 90 V168"/>
+    </g>
+    <g fill="#2f5bff" stroke="none">
+      <rect x="372" y="292" width="6" height="6"/><rect x="372" y="304" width="6" height="6"/><rect x="372" y="316" width="6" height="6"/>
+      <rect x="490" y="268" width="6" height="6"/><rect x="490" y="280" width="6" height="6"/><rect x="490" y="292" width="6" height="6"/>
+      <rect x="608" y="244" width="6" height="6"/><rect x="608" y="256" width="6" height="6"/><rect x="608" y="268" width="6" height="6"/>
+      <rect x="726" y="220" width="6" height="6"/><rect x="726" y="232" width="6" height="6"/><rect x="726" y="244" width="6" height="6"/>
+    </g>
+  </g>
+  <g class="cards">
+    <g transform="translate(392 318) rotate(-8)">
+      <rect width="188" height="226" rx="8" fill="#fff" stroke="#111" stroke-opacity=".16"/>
+      <text x="16" y="28" fill="#6a6965" font-family="Inter, Arial, sans-serif" font-size="11">02 / 06</text>
+      <text x="16" y="78" fill="#0d0d0d" font-family="Inter Tight, Arial, sans-serif" font-size="26" font-weight="600">CASSO AI</text>
+      <g stroke="#111" fill="none" stroke-opacity=".8">
+        <circle cx="48" cy="128" r="6"/><circle cx="48" cy="156" r="6"/><circle cx="48" cy="184" r="6"/>
+        <circle cx="84" cy="120" r="6"/><circle cx="84" cy="148" r="6"/><circle cx="84" cy="176" r="6"/><circle cx="84" cy="198" r="6"/>
+        <circle cx="120" cy="136" r="6"/><circle cx="120" cy="168" r="6"/>
+        <path d="M54 128 L78 120 M54 128 L78 148 M54 156 L78 148 M54 184 L78 176 M90 148 L114 136 M90 176 L114 168"/>
+      </g>
+      <rect x="16" y="196" width="92" height="18" rx="9" fill="#f4f4f2" stroke="#111" stroke-opacity=".12"/>
+      <text x="24" y="209" fill="#0d0d0d" font-family="Inter, Arial, sans-serif" font-size="10">Local inference</text>
+    </g>
+    <g transform="translate(548 292) rotate(4)">
+      <rect width="168" height="226" rx="8" fill="#2f5bff"/>
+      <text x="16" y="28" fill="#d6deff" font-family="Inter, Arial, sans-serif" font-size="11">03 / 06</text>
+      <text x="16" y="78" fill="#fff" font-family="Inter Tight, Arial, sans-serif" font-size="30" font-weight="600">Ant</text>
+      <text x="16" y="112" fill="#fff" font-family="Inter Tight, Arial, sans-serif" font-size="30" font-weight="600">Streams</text>
+      <rect x="28" y="136" width="42" height="58" fill="none" stroke="#fff" stroke-width="2"/>
+      <rect x="82" y="146" width="58" height="42" rx="6" fill="none" stroke="#fff" stroke-width="2"/>
+      <path d="M40 154 L40 176 L56 165 Z" fill="none" stroke="#fff" stroke-width="2"/>
+    </g>
+    <g transform="translate(704 268) rotate(12)">
+      <rect width="156" height="210" rx="8" fill="#111214"/>
+      <text x="16" y="28" fill="#9a9a96" font-family="Inter, Arial, sans-serif" font-size="11">01 / 06</text>
+      <text x="16" y="72" fill="#f4f4f2" font-family="Inter Tight, Arial, sans-serif" font-size="24" font-weight="600">CASSO</text>
+      <text x="16" y="100" fill="#f4f4f2" font-family="Inter Tight, Arial, sans-serif" font-size="24" font-weight="600">Data Center</text>
+      <g stroke="#f4f4f2" fill="none">
+        <rect x="28" y="122" width="28" height="58"/><rect x="64" y="116" width="28" height="64"/><rect x="100" y="122" width="28" height="58"/>
+        <path d="M28 136 H56 M28 150 H56 M64 132 H92 M64 148 H92 M100 136 H128 M100 150 H128"/>
+      </g>
+    </g>
+  </g>
+  <rect width="980" height="760" fill="url(#fade)"/>
+</svg>
