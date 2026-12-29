@@ -66,6 +66,20 @@ function bindNav(){
   const onScroll = () => nav.classList.toggle('scrolled', scrollY > 40);
   addEventListener('scroll', onScroll, {passive:true});
   onScroll();
+  const btn = nav.querySelector('.menu-btn');
+  const links = nav.querySelector('.links');
+  if(!btn || !links) return;
+  btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', String(open));
+    links.classList.toggle('open', open);
+  });
+  links.addEventListener('click', (e) => {
+    if(e.target.closest('a')){
+      btn.setAttribute('aria-expanded', 'false');
+      links.classList.remove('open');
+    }
+  });
 }
 
 function revealWithoutGsap(){
@@ -89,11 +103,11 @@ async function setupMotion(lite){
     return null;
   }
   gsap.registerPlugin(ScrollTrigger);
-  gsap.from('.h-in', {y:40, opacity:0, duration:1.3, ease:'expo.out', stagger:0.09, delay:0.15});
+  gsap.from('.h-in', {y:24, duration:1.1, ease:'expo.out', stagger:0.08, delay:0.1});
   gsap.utils.toArray('section.s').forEach(sec => {
     const items = sec.querySelectorAll('.rv');
-    gsap.from(items, {y:48, opacity:0, duration:1.2, ease:'expo.out', stagger:0.08,
-      scrollTrigger:{trigger:sec, start:'top 78%'}});
+    gsap.from(items, {y:22, duration:0.9, ease:'expo.out', stagger:0.06,
+      scrollTrigger:{trigger:sec, start:'top 82%'}});
   });
   if(!lite){
     ScrollTrigger.create({

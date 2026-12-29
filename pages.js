@@ -6,6 +6,20 @@ function bindNav(){
   const onScroll = () => nav.classList.toggle('scrolled', scrollY > 40);
   addEventListener('scroll', onScroll, {passive:true});
   onScroll();
+  const btn = nav.querySelector('.menu-btn');
+  const links = nav.querySelector('.links');
+  if(!btn || !links) return;
+  btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', String(open));
+    links.classList.toggle('open', open);
+  });
+  links.addEventListener('click', (e) => {
+    if(e.target.closest('a')){
+      btn.setAttribute('aria-expanded', 'false');
+      links.classList.remove('open');
+    }
+  });
 }
 
 function revealWithoutGsap(){
@@ -41,8 +55,8 @@ async function boot(){
   }
   gsap.registerPlugin(ScrollTrigger);
   gsap.utils.toArray('.rv').forEach(el => {
-    gsap.from(el, {y:36, opacity:0, duration:1, ease:'expo.out',
-      scrollTrigger:{trigger:el, start:'top 86%'}});
+    gsap.from(el, {y:18, duration:0.8, ease:'expo.out',
+      scrollTrigger:{trigger:el, start:'top 90%'}});
   });
 }
 
