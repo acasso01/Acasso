@@ -130,8 +130,9 @@ footer{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;
 @media(max-width:900px){
  .nav{padding:16px 20px;grid-template-columns:1fr auto auto;gap:10px}
  .menu-btn{display:inline-flex}
- .links{display:none;position:absolute;left:0;right:0;top:100%;background:#f3f2ee;border-bottom:1px solid var(--line);padding:12px 20px 18px;flex-direction:column;gap:0}
+ .links{display:none;position:fixed;left:0;right:0;top:var(--nav-h,64px);bottom:0;background:#f3f2ee;padding:18px 22px 32px;flex-direction:column;gap:0;overflow:auto;z-index:49}
  .links.open{display:flex}
+ body.menu-lock{overflow:hidden}
  .links a{padding:12px 0;opacity:1;border-top:1px solid var(--line)}
  .cta{padding:10px 12px;font-size:12px;gap:6px}
  .cta svg{width:12px;height:12px}
