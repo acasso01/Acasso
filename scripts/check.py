@@ -31,7 +31,13 @@ for name,d in docs.items():
   target=unquote(u.path) or name
   if not(root/target).is_file():errors.append(f'{name}: missing {ref}')
   elif u.fragment and target in docs and u.fragment not in docs[target].ids:errors.append(f'{name}: missing anchor {ref}')
-for f in [*root.glob('*.html'),root/'site.js',root/'styles.css',root/'home.js',root/'home.css']:
+for f in [*root.glob('*.html'),root/'site.js',root/'styles.css',root/'home.js',root/'home.css',root/'pages.js']:
  if re.search(r'(?i)(?:AKIA[0-9A-Z]{16}|-----BEGIN (?:RSA |EC )?PRIVATE KEY|service_role\s*[=:]\s*["\'][A-Za-z0-9])',f.read_text()):errors.append(f.name+': possible secret')
+for f in root.glob('*.html'):
+ text=f.read_text()
+ if re.search(r'[—–]', text): errors.append(f.name+': em or en dash')
+ if ' - ' in text: errors.append(f.name+': spaced hyphen punctuation')
+ if re.search(r'ZBook|Firefly 16', text, re.I): errors.append(f.name+': HP model name')
+ if '2027' in text: errors.append(f.name+': ASU start year')
 if errors:print('\n'.join(errors));sys.exit(1)
 print(f'PASS: {len(docs)} pages, local links and anchors, metadata, image alternatives, unique IDs, one h1 per page, and secret-pattern scan.')

@@ -209,10 +209,10 @@ async function startHero3D(){
   model.position.set(0,-2.1,-0.2);
 
   const PROJECTS = [
-    {n:'01', name:'CASSO Data Center', lines:['CASSO','Data Center'], cat:'Infrastructure engineering', tag:'Proxmox VE', tags:['Proxmox','KVM / LXC','Tailscale'], theme:'dark'},
+    {n:'01', name:'CASSO Data Center', lines:['CASSO','Data Center'], cat:'Infrastructure engineering', tag:'HP home server', tags:['Proxmox VE','CASSO-PVE01','Tailscale'], theme:'dark'},
     {n:'02', name:'CASSO AI', lines:['CASSO AI'], cat:'AI infrastructure & studies', tag:'Local inference', tags:['Ollama','Open WebUI','LLM inference'], theme:'light'},
     {n:'03', name:'Ant Streams', lines:['Ant','Streams'], cat:'Personal application project', tag:'Development build', tags:['SwiftUI','Supabase','Node.js'], theme:'blue'},
-    {n:'04', name:'IRON Training', lines:['IRON','Training'], cat:'Personal application project', tag:'iPhone & web', tags:['JavaScript','Responsive UI','Vercel'], theme:'light'},
+    {n:'04', name:'IRON Training', lines:['IRON','Training'], cat:'Personal application project', tag:'Live on the App Store', tags:['App Store','iPhone','iPad'], theme:'light'},
     {n:'05', name:'Casso NOC', lines:['Casso','NOC'], cat:'Network security', tag:'Home Assistant', tags:['Home Assistant','Python','Starlink'], theme:'dark'},
     {n:'06', name:'Jarvis voice assistant', lines:['Jarvis','voice','assistant'], cat:'Embedded systems & AI', tag:'Prototype in progress', tags:['ESP32-S3','Arduino / C++','I2S audio'], theme:'sand'},
   ];

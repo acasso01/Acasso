@@ -5,7 +5,7 @@ import shutil,subprocess,sys
 root=Path(__file__).resolve().parents[1]
 subprocess.run([sys.executable,str(root/'scripts/check.py')],check=True)
 dist=root/'dist';shutil.rmtree(dist,ignore_errors=True);dist.mkdir()
-files={p.name for p in root.glob('*.html')}|{'styles.css','site.js','home.css','home.js'}
+files={p.name for p in root.glob('*.html')}|{'styles.css','site.js','home.css','home.js','pages.js'}
 class Assets(HTMLParser):
  def handle_starttag(self,tag,attrs):
   for k,v in attrs:
