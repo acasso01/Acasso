@@ -9,16 +9,22 @@ function bindNav(){
   const btn = nav.querySelector('.menu-btn');
   const links = nav.querySelector('.links');
   if(!btn || !links) return;
+  const setNavHeight = () => nav.style.setProperty('--nav-h', nav.offsetHeight + 'px');
+  setNavHeight();
+  addEventListener('resize', setNavHeight);
   btn.addEventListener('click', () => {
     const open = btn.getAttribute('aria-expanded') !== 'true';
+    setNavHeight();
     btn.setAttribute('aria-expanded', String(open));
     links.classList.toggle('open', open);
     nav.classList.toggle('menu-open', open);
+    document.body.classList.toggle('menu-lock', open);
   });
   const closeMenu = () => {
     btn.setAttribute('aria-expanded', 'false');
     links.classList.remove('open');
     nav.classList.remove('menu-open');
+    document.body.classList.remove('menu-lock');
   };
   links.addEventListener('click', (e) => {
     if(e.target.closest('a')) closeMenu();
