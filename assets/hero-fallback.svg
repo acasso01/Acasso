@@ -68,7 +68,7 @@
   <g class="cards">
     <g transform="translate(392 318) rotate(-8)">
       <rect width="188" height="226" rx="8" fill="#fff" stroke="#111" stroke-opacity=".16"/>
-      <text x="16" y="28" fill="#6a6965" font-family="Inter, Arial, sans-serif" font-size="11">02 / 06</text>
+      <text x="16" y="28" fill="#6a6965" font-family="Inter, Arial, sans-serif" font-size="11">02 / 07</text>
       <text x="16" y="78" fill="#0d0d0d" font-family="Inter Tight, Arial, sans-serif" font-size="26" font-weight="600">CASSO AI</text>
       <g stroke="#111" fill="none" stroke-opacity=".8">
         <circle cx="48" cy="128" r="6"/><circle cx="48" cy="156" r="6"/><circle cx="48" cy="184" r="6"/>
@@ -81,7 +81,7 @@
     </g>
     <g transform="translate(548 292) rotate(4)">
       <rect width="168" height="226" rx="8" fill="#2f5bff"/>
-      <text x="16" y="28" fill="#d6deff" font-family="Inter, Arial, sans-serif" font-size="11">03 / 06</text>
+      <text x="16" y="28" fill="#d6deff" font-family="Inter, Arial, sans-serif" font-size="11">03 / 07</text>
       <text x="16" y="78" fill="#fff" font-family="Inter Tight, Arial, sans-serif" font-size="30" font-weight="600">Ant</text>
       <text x="16" y="112" fill="#fff" font-family="Inter Tight, Arial, sans-serif" font-size="30" font-weight="600">Streams</text>
       <rect x="28" y="136" width="42" height="58" fill="none" stroke="#fff" stroke-width="2"/>
@@ -90,7 +90,7 @@
     </g>
     <g transform="translate(704 268) rotate(12)">
       <rect width="156" height="210" rx="8" fill="#111214"/>
-      <text x="16" y="28" fill="#9a9a96" font-family="Inter, Arial, sans-serif" font-size="11">01 / 06</text>
+      <text x="16" y="28" fill="#9a9a96" font-family="Inter, Arial, sans-serif" font-size="11">01 / 07</text>
       <text x="16" y="72" fill="#f4f4f2" font-family="Inter Tight, Arial, sans-serif" font-size="24" font-weight="600">CASSO</text>
       <text x="16" y="100" fill="#f4f4f2" font-family="Inter Tight, Arial, sans-serif" font-size="24" font-weight="600">Data Center</text>
       <g stroke="#f4f4f2" fill="none">
