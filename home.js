@@ -6,6 +6,7 @@ const PROJECT_HREFS = [
   'ai-lab.html#casso-ai',
   'ant-streams.html',
   'iron-training.html',
+  'dzo-woodworks.html',
   'casso-noc.html',
   'jarvis.html'
 ];
@@ -239,42 +240,49 @@ async function startHero3D(){
     {n:'02', name:'CASSO AI', lines:['CASSO AI'], cat:'AI infrastructure & studies', tag:'Local inference', tags:['Ollama','Open WebUI','LLM inference'], theme:'light'},
     {n:'03', name:'Ant Streams', lines:['Ant','Streams'], cat:'Personal application project', tag:'Development build', tags:['SwiftUI','Supabase','Node.js'], theme:'blue'},
     {n:'04', name:'IRON Training', lines:['IRON','Training'], cat:'Personal application project', tag:'Live on the App Store', tags:['App Store','iPhone','iPad'], theme:'light'},
-    {n:'05', name:'Casso NOC', lines:['Casso','NOC'], cat:'Network security', tag:'Home Assistant', tags:['Home Assistant','Python','Starlink'], theme:'dark'},
-    {n:'06', name:'Jarvis voice assistant', lines:['Jarvis','voice','assistant'], cat:'Embedded systems & AI', tag:'Prototype in progress', tags:['ESP32-S3','Arduino / C++','I2S audio'], theme:'sand'},
+    {n:'05', name:'DZO Woodworks', lines:['DZO','Woodworks'], cat:'Client application project', tag:'Live on the App Store', tags:['iOS','Time tracking','Client project'], theme:'green'},
+    {n:'06', name:'Casso NOC', lines:['Casso','NOC'], cat:'Network security', tag:'Home Assistant', tags:['Home Assistant','Python','Starlink'], theme:'dark'},
+    {n:'07', name:'Jarvis voice assistant', lines:['Jarvis','voice','assistant'], cat:'Embedded systems & AI', tag:'Prototype in progress', tags:['ESP32-S3','Arduino / C++','I2S audio'], theme:'sand'},
   ];
   const THEMES = {
     dark:  {bg:'#111214', fg:'#f4f4f2', sub:'#9a9a96', line:'rgba(255,255,255,.16)', chip:'rgba(255,255,255,.08)'},
     light: {bg:'#ffffff', fg:'#0d0d0d', sub:'#6a6965', line:'rgba(0,0,0,.12)', chip:'rgba(0,0,0,.04)'},
     blue:  {bg:'#2f5bff', fg:'#ffffff', sub:'#d6deff', line:'rgba(255,255,255,.28)', chip:'rgba(255,255,255,.14)'},
     sand:  {bg:'#e6e1d6', fg:'#0d0d0d', sub:'#66635c', line:'rgba(0,0,0,.14)', chip:'rgba(0,0,0,.05)'},
+    green: {bg:'#143d2c', fg:'#f4f4f2', sub:'#b7cfc3', line:'rgba(255,255,255,.18)', chip:'rgba(255,255,255,.08)'},
   };
   function rr(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
   function art(ctx, p, t, W, H){
     ctx.save();
     ctx.strokeStyle = t.fg; ctx.lineWidth = 2.2; ctx.globalAlpha = .85;
     const cx = W/2, cy = 560;
-    if (p.n==='01'){
+    if (p.name==='CASSO Data Center'){
       for(let i=0;i<3;i++){
         const ox = cx-150+i*120, oy = cy+40 - i*10;
         ctx.strokeRect(ox, oy-150, 80, 210);
         for(let k=1;k<7;k++){ ctx.beginPath(); ctx.moveTo(ox, oy-150+k*30); ctx.lineTo(ox+80, oy-150+k*30); ctx.stroke(); }
       }
-    } else if (p.n==='02'){
+    } else if (p.name==='CASSO AI'){
       const layers=[[3],[4],[4],[2]]; let prev=null;
       layers.forEach((L,li)=>{ const n=L[0]; const xs=cx-210+li*140; const pts=[];
         for(let i=0;i<n;i++){ pts.push([xs, cy-120 + (i-(n-1)/2)*70]); }
         if(prev){ prev.forEach(a=>pts.forEach(b=>{ctx.globalAlpha=.35; ctx.beginPath(); ctx.moveTo(a[0],a[1]); ctx.lineTo(b[0],b[1]); ctx.stroke();})); }
         pts.forEach(q=>{ ctx.globalAlpha=1; ctx.beginPath(); ctx.arc(q[0],q[1],11,0,Math.PI*2); ctx.fillStyle=t.bg; ctx.fill(); ctx.stroke(); });
         prev=pts; });
-    } else if (p.n==='03'){
+    } else if (p.name==='Ant Streams'){
       ctx.strokeRect(cx-190, cy-130, 150, 260);
       rr(ctx, cx+10, cy-90, 190, 180, 14); ctx.stroke();
       ctx.beginPath(); ctx.moveTo(cx-140, cy-40); ctx.lineTo(cx-140, cy+40); ctx.lineTo(cx-75, cy); ctx.closePath(); ctx.stroke();
-    } else if (p.n==='04'){
+    } else if (p.name==='IRON Training'){
       ctx.beginPath(); const pts=[[-240,0],[-140,0],[-100,-20],[-60,90],[-10,-120],[30,60],[70,0],[240,0]];
       pts.forEach((q,i)=>{ const x=cx+q[0], y=cy+q[1]; i?ctx.lineTo(x,y):ctx.moveTo(x,y); }); ctx.stroke();
       ctx.beginPath(); ctx.arc(cx, cy, 170, 0, Math.PI*2); ctx.globalAlpha=.25; ctx.stroke();
-    } else if (p.n==='05'){
+    } else if (p.name==='DZO Woodworks'){
+      ctx.beginPath(); ctx.arc(cx, cy-10, 150, 0, Math.PI*2); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(cx, cy-10); ctx.lineTo(cx, cy-88); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(cx, cy-10); ctx.lineTo(cx+78, cy+28); ctx.stroke();
+      ctx.beginPath(); ctx.arc(cx, cy-10, 8, 0, Math.PI*2); ctx.fillStyle=t.fg; ctx.fill();
+    } else if (p.name==='Casso NOC'){
       const nodes=[[0,0],[170,-90],[190,80],[-160,-100],[-190,70],[20,-170],[-30,170]];
       ctx.globalAlpha=.4;
       for(let i=1;i<nodes.length;i++){ ctx.beginPath(); ctx.moveTo(cx,cy); ctx.lineTo(cx+nodes[i][0], cy+nodes[i][1]); ctx.stroke(); }
@@ -291,7 +299,7 @@ async function startHero3D(){
     ctx.fillStyle=t.bg; ctx.fillRect(0,0,W,H);
     ctx.strokeStyle=t.line; ctx.lineWidth=2; ctx.strokeRect(1,1,W-2,H-2);
     ctx.fillStyle=t.sub; ctx.font='500 24px Inter, sans-serif';
-    ctx.fillText(p.n + ' / 06', 44, 70);
+    ctx.fillText(p.n + ' / 07', 44, 70);
     ctx.textAlign='right'; ctx.fillText(p.cat.toUpperCase(), W-44, 70); ctx.textAlign='left';
     ctx.strokeStyle=t.line; ctx.beginPath(); ctx.moveTo(44,100); ctx.lineTo(W-44,100); ctx.stroke();
     ctx.fillStyle=t.fg; ctx.font='600 92px "Inter Tight", Inter, sans-serif';
@@ -325,7 +333,7 @@ async function startHero3D(){
 
   const carousel = new THREE.Group();
   scene.add(carousel);
-  const CN = 12;
+  const CN = 14;
   const CR = 5.2;
   const CW = 1.6, CH = CW * 860/640;
   const cards = [];
