@@ -35,7 +35,10 @@
   <p class="lead rv">Foundations first, practical projects next. CASSO AI runs on CASSO-AI01, the Ubuntu VM on the HP home server.</p>
 </section>
 <section class="case">
-  <div class="block rv" id="casso-gpu-migration"><p class="kicker">December 30, 2026 / verified migration</p><h2>Local CUDA inference on the migrated HP server</h2>
+  <div class="block rv" id="casso-local-voice"><p class="kicker">December 31, 2026 / local voice tests</p><h2>CASSO AI 3.0 brings speech to Rocky</h2>
+<p>I tested a local speech loop after restarting the voice service. Faster-Whisper transcribed a synthetic math question, Rocky answered through Ollama, and Kokoro spoke the answer. Transcribing the reply recovered “2 plus 2 equals 4.” Live microphone and Open WebUI calls remain unverified.</p>
+<p>Using four CPU threads and INT8 inference, I measured three warm passes over six synthetic English clips totaling 38 words. Base took a median 0.295 seconds per clip with a 7.9% word error rate. Small took 0.807 seconds with zero errors on this sample. I selected Small for accuracy. Kokoro generated 2.304 seconds of audio in a median 0.831 seconds across three warm runs.</p></div>
+<div class="block rv" id="casso-gpu-migration"><p class="kicker">December 30, 2026 / verified migration</p><h2>Local CUDA inference on the migrated HP server</h2>
     <p>Migrated the existing data center to an HP ZBook with an Intel Core i7-12800H, 64 GB RAM and an NVIDIA RTX A2000 8 GB. Dedicated the NVIDIA GPU to the Ubuntu AI VM while retaining Intel graphics for the hypervisor. Preserved existing disks, model definitions, conversations, agent instructions and Home Assistant policy.</p>
     <div class="metrics">
       <article><p class="kicker">Generation throughput</p><h3>About 3.5×</h3><p>Existing Liquid LFM3 1.73B aliases: 27–28 tokens/s on CPU versus about 95 tokens/s with CUDA.</p></article>
