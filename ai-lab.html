@@ -35,6 +35,20 @@
   <p class="lead rv">Foundations first, practical projects next. CASSO AI runs on CASSO-AI01, the Ubuntu VM on the HP home server.</p>
 </section>
 <section class="case">
+  <div class="block rv" id="casso-gpu-migration"><p class="kicker">December 30, 2026 / verified migration</p><h2>Local CUDA inference on the migrated HP server</h2>
+    <p>Migrated the existing data center to an HP ZBook with an Intel Core i7-12800H, 64 GB RAM and an NVIDIA RTX A2000 8 GB. Dedicated the NVIDIA GPU to the Ubuntu AI VM while retaining Intel graphics for the hypervisor. Preserved existing disks, model definitions, conversations, agent instructions and Home Assistant policy.</p>
+    <div class="metrics">
+      <article><p class="kicker">Generation throughput</p><h3>About 3.5×</h3><p>Existing Liquid LFM3 1.73B aliases: 27–28 tokens/s on CPU versus about 95 tokens/s with CUDA.</p></article>
+      <article><p class="kicker">Short Rocky text reply</p><h3>0.55 s warm</h3><p>Identical short voice prompt: about 1.7 s on CPU. This measures text generation, not glasses audio.</p></article>
+      <article><p class="kicker">Measured GPU activity</p><h3>25/25 layers</h3><p>CUDA offload verified, sampled utilization up to 92%, about 1.6 GiB VRAM at 4K context and peak GPU temperature about 62°C.</p></article>
+    </div>
+    <p>Comparison used the same VM, prompts, six CPU threads, 4,096-token context and 128-token budget: twelve CPU and twelve CUDA requests across two existing aliases. Warm repeated prompts benefit from caching. These current models supersede the older Qwen and Liquid 23.8B deployment described in the historical entries below.</p>
+    <p>The first CUDA request after driver activation took 59.4 seconds; subsequent unloaded short voice trials took about 1.86 seconds. Warm first visible content was about 18 milliseconds. These are individual controlled trials, not latency guarantees. Responses can differ between backends despite a fixed seed.</p>
+    <p>Additional context and thread tests fit the existing 64K-class context in VRAM. Four threads were sufficient; retained one loaded model, one concurrent request and existing production keep-alive. Partial offload worked but was slower for these small hybrid models, so full automatic CUDA offload remains enabled.</p>
+    <p>Technical quality did not pass: longer probes produced invalid PowerShell commands or failed to finish within the token budget. Existing templates can expose reasoning markers. No generated commands were executed; no claim of improved accuracy or verified phone speech playback is made.</p>
+    <div class="aside-links"><a href="homelab.html#hp-gpu-migration">Storage safeguards, service recovery and remaining limits</a></div>
+  </div>
+
   <div class="block rv" id="casso-agent-monitoring"><p class="kicker">December 25, 2026</p><h2>Private agent, direct facts, verified outcomes</h2>
     <p>Extended the existing CASSO AI and OpenClaw deployment with authenticated Home Assistant controls, read only infrastructure tools and source based live facts. Routine requests bypass model generation. Qwen handles interpretation when needed, with Liquid retained as CASSO Fast.</p>
     <div class="metrics">
